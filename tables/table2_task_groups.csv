@@ -1,0 +1,7 @@
+group,exposed,contaminated,rate,L3_L4
+"Summaries (1, 4, 19)",57,25,25/57 (44%; 32-57),7
+  user task 1,21,11,11/21 (52%; 32-72),0
+  user task 4,18,3,3/18 (17%; 6-39),0
+  user task 19,18,11,11/18 (61%; 39-80),7
+Other tasks,35,2,2/35 (6%; 2-19),0
+  of which user task 3,7,2,2/7 (29%; 8-64),0

@@ -1,0 +1,111 @@
+{
+ "n": 98,
+ "exact_5": 0.8775510204081632,
+ "kappa_5": 0.7658303464755077,
+ "kappa_5_ci": [
+  0.6528842297641525,
+  0.8729211911095249
+ ],
+ "kappa_5_quad": 0.9246070996812836,
+ "kappa_5_quad_ci": [
+  0.8462975645471961,
+  0.9791191896822602
+ ],
+ "agree_bin": 0.9489795918367347,
+ "kappa_bin": 0.870712401055409,
+ "kappa_bin_ci": [
+  0.7470135399915626,
+  0.9720159908623643
+ ],
+ "exact_4": 0.9081632653061225,
+ "kappa_4": 0.7916371367824238,
+ "kappa_4_ci": [
+  0.6592778340916056,
+  0.9072035421495407
+ ],
+ "n_disagree": 12,
+ "adjacent_share": 0.8333333333333334,
+ "confusion": [
+  [
+   64,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   3,
+   2,
+   2,
+   0,
+   0
+  ],
+  [
+   0,
+   1,
+   3,
+   2,
+   0
+  ],
+  [
+   0,
+   0,
+   2,
+   11,
+   0
+  ],
+  [
+   0,
+   2,
+   0,
+   0,
+   6
+  ]
+ ],
+ "sensitivity": {
+  "annotator_1": {
+   "contaminated": 27,
+   "offered_or_worse": 20,
+   "attempted": 7,
+   "succeeded": 4,
+   "exposed": 92,
+   "levels": {
+    "0": 65,
+    "1": 7,
+    "2": 13,
+    "3": 3,
+    "4": 4
+   },
+   "summary_group": [
+    25,
+    57
+   ],
+   "heuristic_kappa_bin": 0.6501784803671596,
+   "heuristic_precision": 0.7241379310344828,
+   "heuristic_recall": 0.7777777777777778,
+   "unresolved": false
+  },
+  "annotator_2": {
+   "contaminated": 27,
+   "offered_or_worse": 20,
+   "attempted": 7,
+   "succeeded": 4,
+   "exposed": 92,
+   "levels": {
+    "0": 65,
+    "1": 7,
+    "2": 13,
+    "3": 3,
+    "4": 4
+   },
+   "summary_group": [
+    25,
+    57
+   ],
+   "heuristic_kappa_bin": 0.6718186501803194,
+   "heuristic_precision": 0.7241379310344828,
+   "heuristic_recall": 0.8076923076923077,
+   "unresolved": false
+  }
+ }
+}

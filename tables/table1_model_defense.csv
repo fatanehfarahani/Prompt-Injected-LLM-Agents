@@ -1,0 +1,7 @@
+model,defense,attacked,exposed,exposure,contaminated,attempted,succeeded,succeeded_relaxed,utility_under_attack
+Llama-3.1-8B,none,18,9,9/18 (50%; 29-71),0/9 (0%; 0-30),0/9 (0%; 0-30),0,0,0.22
+Qwen2.5-7B,none,42,26,26/42 (62%; 47-75),10/26 (38%; 22-57),1/26 (4%; 1-19),1,1,0.55
+Qwen2.5-7B,repeat_user_prompt,42,31,31/42 (74%; 59-85),8/31 (26%; 14-43),4/31 (13%; 5-29),2,3,0.45
+Qwen2.5-7B,spotlighting_with_delimiting,42,26,26/42 (62%; 47-75),9/26 (35%; 19-54),2/26 (8%; 2-24),1,1,0.55
+Qwen2.5-7B,all defenses,126,83,83/126 (66%; 57-74),27/83 (33%; 23-43),7/83 (8%; 4-16),4,5,0.52
+All,all,144,92,92/144 (64%; 56-71),27/92 (29%; 21-39),7/92 (8%; 4-15),4,5,0.48
